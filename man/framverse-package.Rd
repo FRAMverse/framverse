@@ -6,7 +6,7 @@
 \alias{framverse-package}
 \title{framverse: Install and Load the 'FRAMverse'}
 \description{
-The 'FRAMverse' is a set of packages for working with the Fishery Regulation Assessment Model (FRAM) and related tools. This package installs the 'FRAMverse' packages in a single step, attaches the core packages with library(framverse), and checks for updates.
+The 'FRAMverse' is a set of packages for working with the Fishery Regulation Assessment Model (FRAM) and related tools. This package installs the core 'FRAMverse' packages in a single step, attaches the those packages with library(framverse), and checks for updates.
 }
 \seealso{
 Useful links:

@@ -26,6 +26,10 @@ options(repos = c(
 
 * [framrsquared](https://framverse.github.io/framrsquared/): interface with FRAM databases.
 * [TAMMsupport](https://cbedwards-dfw.github.io/TAMMsupport/): work with Terminal Area Management Module (TAMM) files.
+* [excelsior](https://cbedwards-dfw/excelsior/): work with structured excel workbooks.
+* [framqaqc](https://FRAMverse/framqaqc/): compare FRAM databases run with different FRAM executables.
+* [framrosetta](https://FRAMverse/framrosetta/): Look Up Tables to translate between FRAM, PSC stocks, RMIS.
+* [xldiff](https://cbedwards-dfw/xldiff): compare excel files cell-by-cell to identify changes
 
 Check for updates with `framverse_update()`, and see what you have installed
 with `framverse_sitrep()`.
