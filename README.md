@@ -1,0 +1,31 @@
+# framverse
+
+The framverse is a set of R packages for working with the Fishery Regulation
+Assessment Model (FRAM) and related tools. This package installs them all in
+one step and loads the core packages with `library(framverse)`.
+
+## Installation
+
+```r
+install.packages("framverse",
+  repos = c("https://framverse.r-universe.dev", "https://cloud.r-project.org"))
+```
+
+To make updates and future installs easier, add the FRAMverse repository to
+your `.Rprofile` (open it with `usethis::edit_r_profile()`):
+
+```r
+options(repos = c(
+  framverse = "https://framverse.r-universe.dev",
+  CRAN      = "https://cloud.r-project.org"))
+```
+
+## Usage
+
+`library(framverse)` attaches the core packages:
+
+* [framrsquared](https://framverse.github.io/framrsquared/): interface with FRAM databases.
+* [TAMMsupport](https://cbedwards-dfw.github.io/TAMMsupport/): work with Terminal Area Management Module (TAMM) files.
+
+Check for updates with `framverse_update()`, and see what you have installed
+with `framverse_sitrep()`.

@@ -1,0 +1,38 @@
+Package: framverse
+Title: Install and Load the 'FRAMverse'
+Version: 0.1.0
+Authors@R: 
+    person("Collin", "Edwards", , "Collin.Edwards@dfw.wa.gov", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-4937-5159"))
+Description: The 'FRAMverse' is a set of packages for working with the
+    Fishery Regulation Assessment Model (FRAM) and related tools. This
+    package installs the core 'FRAMverse' packages in a single step, attaches
+    the those packages with library(framverse), and checks for updates.
+License: MIT + file LICENSE
+URL: https://framverse.github.io/framverse/, https://github.com/FRAMverse/framverse
+BugReports: https://github.com/FRAMverse/framverse/issues
+Depends: 
+    R (>= 4.1)
+Imports: 
+    cli,
+    utils,
+    framrsquared,
+    TAMMsupport,
+    excelsior,
+    framqaqc,
+    framrosetta,
+    xldiff
+Suggests: 
+    testthat (>= 3.0.0)
+Remotes: 
+    FRAMverse/framrsquared,
+    cbedwards-dfw/TAMMsupport,
+    cbedwards-dfw/excelsior,
+    FRAMverse/framqaqc,
+    FRAMverse/framrosetta,
+    cbedwards-dfw/xldiff
+Additional_repositories: https://framverse.r-universe.dev
+Config/testthat/edition: 3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0
